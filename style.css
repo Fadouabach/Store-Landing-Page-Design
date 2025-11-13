@@ -1,0 +1,31 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+.hero {
+  background: url('https://images.unsplash.com/photo-1512436991641-6745cdb1723f') center/cover no-repeat;
+  height: 70vh;
+}
+.nav-link {
+  color: #333;
+  font-weight: 500;
+}
+.nav-link:hover {
+  color: #000;
+  text-decoration: underline;
+}
+.card {
+  border: none;
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+@media (max-width: 768px) {
+  .hero {
+    height: 50vh;
+  }
+  h1, h2 {
+    font-size: 1.5rem;
+  }
+}

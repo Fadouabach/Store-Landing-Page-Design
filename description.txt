@@ -1,0 +1,7 @@
+Design Choices Description:
+
+For this project, I used a simple and clean layout with Bootstrap’s grid system 
+to make the page responsive. The colors are light and neutral to create a 
+modern and professional look. I used a hero image to attract attention and 
+display the store’s theme. The products are arranged in a grid for easy viewing, 
+and the footer includes social media links to make the design complete.
